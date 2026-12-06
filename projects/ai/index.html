@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Study Assistant</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #10152e;
+    color: white;
+    text-align: center;
+}
+header {
+    background: #242b59;
+    padding: 25px;
+}
+header h1 {
+    color: #a78bfa;
+}
+.container {
+    background: #202750;
+    margin: 60px auto;
+    padding: 35px;
+    width: 75%;
+    max-width: 550px;
+    border-radius: 20px;
+}
+textarea {
+    width: 90%;
+    height: 100px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+button {
+    background: #8b5cf6;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+#result {
+    background: #303968;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+footer {
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🤖 SMART STUDY ASSISTANT</h1>
+<p>Your Learning Partner</p>
+</header>
+
+<div class="container">
+<h2>Learn Something New!</h2>
+<p>Enter a topic to get a simple study explanation.</p>
+
+<textarea id="topic" placeholder="Enter your study topic..."></textarea>
+
+<br>
+
+<button onclick="explain()">Explain Topic</button>
+
+<div id="result">
+Your explanation will appear here.
+</div>
+</div>
+
+<footer>
+<p>© 2026 Smart Study Assistant | Swathi</p>
+</footer>
+
+<script>
+function explain() {
+    var topic = document.getElementById("topic").value;
+
+    if(topic.trim() == "") {
+        document.getElementById("result").innerHTML =
+        "Please enter a topic!";
+    }
+    else {
+        document.getElementById("result").innerHTML =
+        "You selected: " + topic +
+        "<br><br>This is your study topic. Research it using trusted learning resources and prepare your own notes.";
+    }
+}
+</script>
+
+</body>
+</html>
